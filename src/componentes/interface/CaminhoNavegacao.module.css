@@ -1,0 +1,42 @@
+.conteiner {
+    margin-bottom: 24px;
+}
+
+.lista {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    -moz-column-gap: 8px;
+    column-gap: 8px;
+    row-gap: 4px;
+    font-size: var(--tamanho-pequeno2);
+    line-height: 20px;
+    color: var(--cor-texto-fraco);
+}
+
+.itemIcone {
+    display: flex;
+    align-items: center;
+    -moz-column-gap: 8px;
+    column-gap: 8px;
+}
+
+.icone {
+    height: 16px;
+    width: 16px;
+    color: var(--cor-texto-fraco);
+}
+
+.rotuloAtual {
+    font-weight: 600;
+    color: var(--cor-texto-suave);
+}
+
+.linkRotulo {
+    font-weight: 500;
+    color: var(--cor-primaria);
+}
+
+.linkRotulo:hover {
+    color: var(--cor-primaria-escura);
+}

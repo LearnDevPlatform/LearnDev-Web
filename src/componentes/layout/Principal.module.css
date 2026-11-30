@@ -1,0 +1,14 @@
+.conteiner {
+    min-height: 100vh;
+    background-color: var(--cor-fundo);
+}
+
+.principal {
+    min-height: 100vh;
+}
+
+@media (min-width: 1024px) {
+    .principal {
+        margin-left: 224px;
+    }
+}

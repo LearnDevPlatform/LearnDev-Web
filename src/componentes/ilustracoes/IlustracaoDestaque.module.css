@@ -1,0 +1,142 @@
+@keyframes float {
+    0%,
+    100% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-14px);
+    }
+}
+
+@keyframes floatSlow {
+    0%,
+    100% {
+        transform: translateY(0px) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(-10px) rotate(3deg);
+    }
+}
+
+.conteiner {
+    position: relative;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    max-width: 448px;
+    transform-style: preserve-3d;
+}
+
+.conteinerItem {
+    position: absolute;
+    inset: -2rem;
+    z-index: -10;
+    border-radius: 48px;
+    background-image: linear-gradient(to bottom right, var(--cor-primaria-fundo), var(--cor-secundaria-fundo));
+}
+
+.conteinerIcone {
+    position: absolute;
+    top: -2rem;
+    right: -1.5rem;
+    border-radius: 16px;
+    background-color: var(--cor-superficie);
+    padding: 12px;
+    box-shadow: var(--sombra-media);
+}
+
+.icone {
+    height: 28px;
+    width: 28px;
+    color: var(--cor-primaria);
+}
+
+.conteinerRotulo {
+    position: absolute;
+    top: 33.333333%;
+    left: -2.5rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-radius: 9999px;
+    background-color: var(--cor-superficie);
+    padding: 8px 16px;
+    box-shadow: var(--sombra-media);
+}
+
+.rotulo {
+    height: 10px;
+    width: 10px;
+    border-radius: 9999px;
+    background-color: var(--cor-sucesso);
+}
+
+.rotuloRitmo {
+    font-size: var(--tamanho-pequeno1);
+    line-height: 16px;
+    font-weight: 700;
+    color: var(--cor-texto);
+}
+
+.conteinerTextoQuandoPrecisar {
+    position: absolute;
+    bottom: -1.5rem;
+    right: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-radius: 16px;
+    background-color: var(--cor-fundo-codigo);
+    padding: 12px 16px;
+    color: var(--cor-branca);
+    box-shadow: var(--sombra-media);
+}
+
+.iconeRepetir {
+    height: 20px;
+    width: 20px;
+    color: var(--cor-primaria);
+}
+
+.textoQuandoPrecisar {
+    font-size: var(--tamanho-minimo);
+    line-height: 1;
+    color: var(--cor-branca-suave);
+}
+
+.textoRevisaoGuiada {
+    font-size: var(--tamanho-pequeno2);
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.estrela {
+    position: absolute;
+    top: -1rem;
+    left: 40px;
+    height: 20px;
+    width: 20px;
+    animation: float 4s ease-in-out infinite;
+    color: var(--cor-primaria);
+}
+
+.estrelaConteiner {
+    position: absolute;
+    bottom: 40px;
+    left: -1.5rem;
+    height: 12px;
+    width: 12px;
+    animation: floatSlow 6s ease-in-out infinite;
+    color: var(--cor-secundaria);
+}
+
+.pontos {
+    position: absolute;
+    bottom: -2.5rem;
+    left: 33.333333%;
+    height: 16px;
+    width: 48px;
+    color: var(--cor-primaria-borda);
+}

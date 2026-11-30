@@ -1,0 +1,333 @@
+.cabecalho {
+    transition: padding 300ms ease, background-color 300ms ease, box-shadow 300ms ease;
+}
+
+.rolado {
+    background-color: var(--cor-superficie-translucida);
+    box-shadow: var(--sombra-media);
+    backdrop-filter: blur(12px);
+}
+
+.transparente {
+    background-color: transparent;
+}
+
+.menuCelular {
+    background-color: var(--cor-superficie);
+    border-color: var(--cor-borda);
+}
+
+@keyframes pulse {
+    50% {
+        opacity: .5;
+    }
+}
+
+.conteiner {
+    height: 40px;
+    width: 112px;
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    border-radius: 12px;
+    background-color: var(--cor-superficie-destaque);
+}
+
+.linkIrPainel {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border-radius: 12px;
+    padding: 8px 12px;
+    font-size: var(--tamanho-pequeno2);
+    line-height: 20px;
+    font-weight: 600;
+    color: var(--cor-primaria);
+}
+
+.linkIrPainel:hover {
+    background-color: var(--cor-primaria-fundo);
+}
+
+.icone {
+    height: 16px;
+    width: 16px;
+}
+
+.linkAtivo {
+    width: 100%;
+    border: 1px solid var(--cor-borda);
+    background-color: var(--cor-fundo);
+    padding: 12px 16px;
+}
+
+.linkInativo {
+    padding: 6px 8px;
+}
+
+.link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    border-radius: 12px;
+    text-align: left;
+    transition: all .15s ease;
+}
+
+.link:hover {
+    background-color: var(--cor-primaria-fundo);
+}
+
+.link:hover .avatar {
+    outline: 2px solid var(--cor-primaria-borda);
+}
+
+.rotulo {
+    min-width: 0px;
+}
+
+.rotuloNome {
+    display: block;
+    max-width: 128px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: var(--tamanho-pequeno2);
+    line-height: 20px;
+    font-weight: 600;
+    color: var(--cor-texto);
+}
+
+.rotuloItem {
+    display: block;
+    max-width: 128px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: var(--tamanho-pequeno1);
+    line-height: 16px;
+    color: var(--cor-texto-fraco);
+}
+
+.linkAtivoNotificacoes {
+    width: 100%;
+    justify-content: flex-start;
+    gap: 12px;
+    border: 1px solid var(--cor-borda);
+    background-color: var(--cor-fundo);
+    padding: 12px 16px;
+    font-size: var(--tamanho-pequeno2);
+    line-height: 20px;
+    font-weight: 600;
+}
+
+.linkInativoNotificacoes {
+    padding: 8px;
+}
+
+.linkNotificacoes {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    color: var(--cor-texto-suave);
+    transition: all .15s ease;
+}
+
+.linkNotificacoes:hover {
+    background-color: var(--cor-primaria-fundo);
+    color: var(--cor-primaria);
+}
+
+.iconeSino {
+    height: 20px;
+    width: 20px;
+}
+
+.rotuloAtivo {
+    margin-left: auto;
+}
+
+.rotuloInativo {
+    position: absolute;
+    right: -0.25rem;
+    top: -0.25rem;
+}
+
+.rotuloAtivoRotulo {
+    display: inline-flex;
+    min-width: 20px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+    background-color: var(--cor-botao);
+    padding: 2px 6px;
+    font-size: var(--tamanho-minimo);
+    font-weight: 700;
+    line-height: 1;
+    color: var(--cor-branca);
+}
+
+.conteinerRolado {
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+.conteinerPadrao {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.cabecalhoConteiner {
+    position: fixed;
+    left: 0px;
+    right: 0px;
+    top: 0px;
+    z-index: 50;
+}
+
+.navegacao {
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    max-width: 1280px;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 24px;
+    padding-right: 24px;
+}
+
+.conteinerLinkRotulo {
+    display: none;
+    align-items: center;
+    gap: 32px;
+}
+
+@media (min-width: 1024px) {
+    .conteinerLinkRotulo {
+        display: flex;
+    }
+}
+
+.linkRotulo {
+    font-size: var(--tamanho-pequeno2);
+    line-height: 20px;
+    font-weight: 500;
+    color: var(--cor-texto-suave);
+    transition: all .15s ease;
+}
+
+.linkRotulo:hover {
+    color: var(--cor-primaria);
+}
+
+.linkBuscarUsuarios {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    padding: 8px;
+    color: var(--cor-texto-suave);
+    transition: all .15s ease;
+}
+
+.linkBuscarUsuarios:hover {
+    background-color: var(--cor-primaria-fundo);
+    color: var(--cor-primaria);
+}
+
+.conteinerLinkEntrar {
+    display: none;
+    align-items: center;
+    gap: 12px;
+}
+
+@media (min-width: 1024px) {
+    .conteinerLinkEntrar {
+        display: flex;
+    }
+}
+
+.linkEntrar {
+    padding-left: 8px;
+    padding-right: 8px;
+    font-size: var(--tamanho-pequeno2);
+    line-height: 20px;
+    font-weight: 600;
+    color: var(--cor-texto-suave);
+    transition: all .15s ease;
+}
+
+.linkEntrar:hover {
+    color: var(--cor-primaria);
+}
+
+.conteinerBotaoAbrirMenu {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+@media (min-width: 1024px) {
+    .conteinerBotaoAbrirMenu {
+        display: none;
+    }
+}
+
+.botaoAbrirMenu {
+    border-radius: 8px;
+    padding: 4px;
+    color: var(--cor-texto);
+}
+
+.iconeFechar {
+    height: 24px;
+    width: 24px;
+}
+
+.menuCelularConteiner {
+    margin-top: 12px;
+    overflow: hidden;
+    border-top: 1px solid var(--cor-borda);
+}
+
+@media (min-width: 1024px) {
+    .menuCelularConteiner {
+        display: none;
+    }
+}
+
+.conteinerIcone {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 24px;
+}
+
+.linkRotuloMenuCelular {
+    font-weight: 500;
+    color: var(--cor-texto-suave);
+}
+
+.linkBuscarUsuariosIcone {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+    color: var(--cor-texto-suave);
+}
+
+.conteinerUsuario {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    border-top: 1px solid var(--cor-borda);
+    padding-top: 12px;
+}
+
+.linkEntrarMenuCelular {
+    text-align: left;
+    font-size: var(--tamanho-pequeno2);
+    line-height: 20px;
+    font-weight: 600;
+    color: var(--cor-texto-suave);
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <link rel="icon" type="image/png" href="/Logo.png" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LearnDev — Aprenda programação do zero</title>
+    <meta name="description" content="Aprenda programação do zero com o LearnDev. Estude lógica de programação, desenvolvimento web e JavaScript com aulas interativas e exercícios práticos." />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://learndev.com.br/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="LearnDev" />
+    <meta property="og:title" content="LearnDev — Aprenda programação do zero" />
+    <meta property="og:description" content="Aprenda programação do zero com o LearnDev. Estude lógica de programação, desenvolvimento web e JavaScript com aulas interativas e exercícios práticos." />
+    <meta property="og:url" content="https://learndev.com.br/" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="LearnDev — Aprenda programação do zero" />
+    <meta name="twitter:description" content="Aprenda programação do zero com o LearnDev. Estude lógica de programação, desenvolvimento web e JavaScript com aulas interativas e exercícios práticos." />
+    <script id="learndev-structured-data" type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"LearnDev","url":"https://learndev.com.br/","inLanguage":"pt-BR"},{"@type":"Organization","name":"LearnDev","url":"https://learndev.com.br/"}]}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      // Aplica o tema escuro antes de a página aparecer (evita piscar o tema claro)
+      var tema = localStorage.getItem('learndev-tema') || 'sistema';
+      var escuro = tema === 'escuro' || (tema === 'sistema' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      document.documentElement.classList.toggle('dark', escuro);
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

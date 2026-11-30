@@ -1,0 +1,309 @@
+.conteinerSelecionado {
+    border-color: var(--cor-primaria);
+    background-color: var(--cor-primaria-fundo);
+    box-shadow: var(--sombra-media);
+}
+
+.conteinerPadrao {
+    border-color: var(--cor-borda);
+    background-color: var(--cor-superficie);
+}
+
+.conteinerPadrao:hover {
+    border-color: var(--cor-primaria-borda);
+}
+
+.conteiner {
+    display: block;
+    cursor: pointer;
+    border-radius: 16px;
+    border: 1px solid var(--cor-borda);
+    padding: 20px;
+    transition: all .15s ease;
+}
+
+.campoOpcao {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0 solid var(--cor-borda);
+}
+
+.rotulo {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.rotuloSelecionado {
+    border-color: var(--cor-primaria);
+    background-color: var(--cor-botao);
+    color: var(--cor-branca);
+}
+
+.rotuloPadrao {
+    border-color: var(--cor-borda);
+    background-color: var(--cor-superficie);
+}
+
+.rotuloSelecionadoRotulo {
+    margin-top: 2px;
+    display: flex;
+    height: 20px;
+    width: 20px;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+    border: 1px solid var(--cor-borda);
+}
+
+.icone {
+    height: 14px;
+    width: 14px;
+}
+
+.rotuloItem {
+    display: block;
+    font-family: var(--fonte-titulo);
+    font-weight: 600;
+    color: var(--cor-texto);
+}
+
+.rotuloDescricao {
+    margin-top: 4px;
+    display: block;
+    font-size: var(--tamanho-pequeno2);
+    line-height: 1.625;
+    color: var(--cor-texto-suave);
+}
+
+.textoVamosFazer {
+    border-radius: 16px;
+    background-color: var(--cor-fundo);
+    padding: 16px 20px;
+    font-size: var(--tamanho-pequeno2);
+    line-height: 1.625;
+    color: var(--cor-texto-suave);
+}
+
+.grupoCampos > * + * {
+    margin-top: 12px;
+}
+
+.textoAlerta {
+    font-size: var(--tamanho-pequeno2);
+    line-height: 20px;
+    color: var(--cor-erro-texto);
+}
+
+.conteinerSecao {
+    min-height: 100vh;
+    background-color: var(--cor-fundo);
+    padding: 40px 24px;
+}
+
+@media (min-width: 640px) {
+    .conteinerSecao {
+        padding-top: 64px;
+        padding-bottom: 64px;
+    }
+}
+
+.secao {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 672px;
+    border-radius: 24px;
+    border: 1px solid var(--cor-borda);
+    background-color: var(--cor-superficie);
+    padding: 24px;
+    box-shadow: var(--sombra-media);
+}
+
+@media (min-width: 640px) {
+    .secao {
+        padding: 40px;
+    }
+}
+
+.conteinerRotuloLearndev {
+    margin-bottom: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.rotuloLearndev {
+    font-family: var(--fonte-titulo);
+    font-size: var(--tamanho-base2);
+    line-height: 28px;
+    font-weight: 700;
+    color: var(--cor-primaria);
+}
+
+.conteinerRotuloPasso {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.rotuloPasso {
+    font-size: var(--tamanho-pequeno2);
+    line-height: 20px;
+    font-weight: 500;
+    color: var(--cor-texto-fraco);
+}
+
+.textoPreparandoOnboarding {
+    padding-top: 64px;
+    padding-bottom: 64px;
+    text-align: center;
+    font-size: var(--tamanho-pequeno2);
+    line-height: 20px;
+    color: var(--cor-texto-fraco);
+}
+
+.conteinerErroCarregamento {
+    border-radius: 16px;
+    background-color: var(--cor-erro-fundo);
+    padding: 20px;
+    font-size: var(--tamanho-pequeno2);
+    line-height: 1.625;
+    color: var(--cor-erro-texto);
+}
+
+.rotuloIcone {
+    margin-bottom: 20px;
+    display: flex;
+    height: 56px;
+    width: 56px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 16px;
+    background-color: var(--cor-primaria-fundo);
+    color: var(--cor-primaria);
+}
+
+.iconeSecao {
+    height: 28px;
+    width: 28px;
+}
+
+.textoChamada {
+    margin-bottom: 12px;
+    font-size: var(--tamanho-pequeno1);
+    line-height: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    color: var(--cor-primaria);
+}
+
+.titulo {
+    font-family: var(--fonte-titulo);
+    font-size: var(--tamanho-titulo1);
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--cor-texto);
+}
+
+@media (min-width: 640px) {
+    .titulo {
+        font-size: var(--tamanho-titulo2);
+        line-height: 40px;
+    }
+}
+
+.textoDescricao {
+    margin-top: 16px;
+    font-size: var(--tamanho-base1);
+    line-height: 1.625;
+    color: var(--cor-texto-suave);
+}
+
+.conteinerConteudo {
+    margin-top: 32px;
+}
+
+.textoAlertaSecao {
+    margin-top: 20px;
+    border-radius: 12px;
+    background-color: var(--cor-erro-fundo);
+    padding: 12px 16px;
+    font-size: var(--tamanho-pequeno2);
+    line-height: 20px;
+    color: var(--cor-erro-texto);
+}
+
+.conteinerBotaoVoltar {
+    margin-top: 32px;
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 12px;
+}
+
+@media (min-width: 640px) {
+    .conteinerBotaoVoltar {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+}
+
+.botaoVoltar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border-radius: 9999px;
+    padding: 12px 20px;
+    font-size: var(--tamanho-pequeno2);
+    line-height: 20px;
+    font-weight: 600;
+    color: var(--cor-texto-suave);
+}
+
+.botaoVoltar:hover {
+    background-color: var(--cor-fundo);
+}
+
+.botaoVoltar:disabled {
+    opacity: 0.5;
+}
+
+.iconeVoltar {
+    height: 16px;
+    width: 16px;
+}
+
+.botao {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border-radius: 9999px;
+    background-color: var(--cor-botao);
+    padding: 12px 20px;
+    font-size: var(--tamanho-pequeno2);
+    line-height: 20px;
+    font-weight: 600;
+    color: var(--cor-branca);
+    box-shadow: var(--sombra-media);
+    transition: all .15s ease;
+}
+
+.botao:hover {
+    background-color: var(--cor-botao-destaque);
+}
+
+.botao:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}

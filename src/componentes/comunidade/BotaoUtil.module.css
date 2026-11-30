@@ -1,0 +1,52 @@
+.conteinerUtil {
+    border-color: var(--cor-primaria);
+    background-color: var(--cor-primaria-fundo);
+    color: var(--cor-primaria);
+}
+
+.conteinerPadrao {
+    border-color: var(--cor-borda);
+    background-color: var(--cor-superficie);
+    color: var(--cor-texto-suave);
+}
+
+.conteinerPadrao:hover {
+    border-color: var(--cor-primaria-borda);
+    color: var(--cor-primaria);
+}
+
+.conteiner {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border-radius: 9999px;
+    border: 1px solid var(--cor-borda);
+    padding: 10px 16px;
+    font-size: var(--tamanho-pequeno2);
+    line-height: 20px;
+    font-weight: 600;
+    transition: all .15s ease;
+}
+
+.conteiner:focus-visible {
+    outline-offset: 2px;
+    outline: 2px solid var(--cor-primaria);
+}
+
+.conteiner:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.icone {
+    height: 16px;
+    width: 16px;
+}
+
+.rotuloTotal {
+    border-left: 1px solid var(--cor-borda);
+    padding-left: 8px;
+    font-size: var(--tamanho-pequeno1);
+    line-height: 16px;
+    font-weight: 700;
+}

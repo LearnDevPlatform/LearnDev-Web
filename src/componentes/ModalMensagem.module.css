@@ -1,0 +1,64 @@
+.fundo {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--cor-sobreposicao);
+    padding: 20px;
+    z-index: 50;
+}
+
+.conteiner {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--cor-superficie);
+    border: 1px solid var(--cor-borda);
+    width: 100%;
+    max-width: 380px;
+    min-height: 220px;
+    border-radius: 16px;
+    box-shadow: var(--sombra-grande);
+    overflow: hidden;
+}
+
+.conteinerMensagem {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    padding: 20px;
+}
+
+.titulo {
+    background-color: var(--cor-primaria-fundo);
+    color: var(--cor-primaria);
+    font-family: var(--fonte-titulo);
+    font-size: var(--tamanho-base2);
+    font-weight: 600;
+    padding: 14px;
+    text-align: center;
+}
+
+.mensagem {
+    color: var(--cor-texto);
+    font-size: var(--tamanho-pequeno2);
+    line-height: 1.6;
+    text-align: center;
+}
+
+.botao {
+    background-color: var(--cor-botao);
+    color: var(--cor-branca);
+    font-weight: 600;
+    width: 150px;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 0 15px 15px 0;
+    align-self: end;
+    transition: all .2s linear;
+}
+
+.botao:hover {
+    background-color: var(--cor-botao-destaque);
+}

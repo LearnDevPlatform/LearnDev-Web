@@ -1,0 +1,87 @@
+@keyframes blink {
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}
+
+.conteiner {
+    overflow: hidden;
+    border-radius: 16px;
+    background-color: var(--cor-fundo-codigo);
+    box-shadow: var(--sombra-grande);
+}
+
+.conteinerRotulo {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    border-bottom: 1px solid var(--cor-vidro-forte);
+    background-color: var(--cor-vidro);
+    padding: 12px 16px;
+}
+
+.rotulo {
+    height: 12px;
+    width: 12px;
+    border-radius: 9999px;
+    background-color: var(--cor-erro);
+}
+
+.rotuloConteiner {
+    height: 12px;
+    width: 12px;
+    border-radius: 9999px;
+    background-color: var(--cor-aviso);
+}
+
+.rotuloArredondado {
+    height: 12px;
+    width: 12px;
+    border-radius: 9999px;
+    background-color: var(--cor-sucesso);
+}
+
+.rotuloTerminal {
+    margin-left: 12px;
+    font-size: var(--tamanho-pequeno1);
+    line-height: 16px;
+    font-weight: 500;
+    color: var(--cor-branca-suave);
+}
+
+.conteinerItem > * + * {
+    margin-top: 8px;
+}
+
+.conteinerItem {
+    padding: 20px;
+    font-family: var(--fonte-codigo);
+    font-size: var(--tamanho-pequeno2);
+    line-height: 20px;
+}
+
+.rotuloBloco {
+    display: inline-block;
+    height: 16px;
+    width: 8px;
+    animation: blink 1s step-end infinite;
+    background-color: var(--cor-texto-codigo);
+    vertical-align: middle;
+}
+
+.linhaComando {
+    color: var(--cor-terciaria);
+}
+
+.linhaSucesso {
+    color: var(--cor-sucesso-texto);
+}
+
+.linhaDestaque {
+    color: var(--cor-primaria);
+}

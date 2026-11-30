@@ -1,0 +1,16 @@
+.conteiner {
+    border-radius: 16px;
+    border: 1px solid var(--cor-borda);
+    box-shadow: var(--sombra-media);
+    backdrop-filter: blur(12px);
+}
+
+.tomClaro {
+    border-color: var(--cor-vidro-forte);
+    background-color: var(--cor-superficie-translucida);
+}
+
+.tomEscuro {
+    border-color: var(--cor-vidro-forte);
+    background-color: var(--cor-vidro);
+}

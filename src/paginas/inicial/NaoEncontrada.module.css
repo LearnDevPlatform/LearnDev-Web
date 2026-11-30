@@ -1,0 +1,25 @@
+.moldura {
+    padding-top: 144px;
+}
+
+@media (min-width: 640px) {
+    .moldura {
+        padding-top: 160px;
+    }
+}
+
+.linkIrInicio {
+    display: inline-flex;
+    border-radius: 9999px;
+    background-color: var(--cor-botao);
+    padding: 12px 20px;
+    font-size: var(--tamanho-pequeno2);
+    line-height: 20px;
+    font-weight: 600;
+    color: var(--cor-branca);
+    box-shadow: var(--sombra-media);
+}
+
+.linkIrInicio:hover {
+    background-color: var(--cor-botao-destaque);
+}

@@ -1,0 +1,41 @@
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.simbolo {
+    display: flex;
+    width: 36px;
+    height: 36px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background-color: var(--cor-primaria);
+    color: var(--cor-branca);
+    box-shadow: var(--sombra-media);
+}
+
+.nome {
+    color: var(--cor-texto);
+    font-family: var(--fonte-titulo);
+    font-size: var(--tamanho-base2);
+    font-weight: 700;
+}
+
+.destaque {
+    color: var(--cor-primaria);
+}
+
+.nomeClaro {
+    color: var(--cor-branca);
+}
+
+.nomeClaro .destaque {
+    color: var(--cor-primaria-borda);
+}
+
+.icone {
+    height: 20px;
+    width: 20px;
+}

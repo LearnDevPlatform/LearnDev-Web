@@ -1,0 +1,18 @@
+.conteiner {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 9999px;
+    border: 1px solid var(--cor-borda);
+    background-color: var(--cor-superficie);
+    padding: 4px 12px;
+    font-size: var(--tamanho-pequeno1);
+    line-height: 16px;
+    font-weight: 500;
+    color: var(--cor-texto-suave);
+    transition: all .15s ease;
+}
+
+.conteiner:hover {
+    border-color: var(--cor-primaria-borda);
+    color: var(--cor-primaria);
+}

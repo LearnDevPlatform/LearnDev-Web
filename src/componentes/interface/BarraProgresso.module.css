@@ -1,0 +1,31 @@
+@keyframes shine {
+    0% {
+        transform: translateX(-100%) skewX(-12deg);
+    }
+
+    100% {
+        transform: translateX(220%) skewX(-12deg);
+    }
+}
+
+.conteiner {
+    height: 10px;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 9999px;
+}
+
+.conteinerRotulo {
+    position: relative;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 9999px;
+    background-image: linear-gradient(to right, var(--cor-botao), var(--cor-secundaria));
+}
+
+.rotulo {
+    position: absolute;
+    inset: 0px;
+    animation: shine 2s ease-in-out infinite;
+    background-color: var(--cor-vidro-forte);
+}

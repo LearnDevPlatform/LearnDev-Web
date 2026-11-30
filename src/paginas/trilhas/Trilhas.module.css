@@ -1,0 +1,45 @@
+.moldura {
+    padding-top: 144px;
+}
+
+@media (min-width: 640px) {
+    .moldura {
+        padding-top: 160px;
+    }
+}
+
+.conteinerCarregandoTrilhas {
+    border-radius: 24px;
+    background-color: var(--cor-superficie);
+    padding: 48px 24px;
+    text-align: center;
+    font-size: var(--tamanho-pequeno2);
+    line-height: 20px;
+    color: var(--cor-texto-fraco);
+    box-shadow: var(--sombra-pequena);
+}
+
+.botaoTentarNovamente {
+    border-radius: 9999px;
+    background-color: var(--cor-botao);
+    padding: 12px 20px;
+    font-size: var(--tamanho-pequeno2);
+    line-height: 20px;
+    font-weight: 600;
+    color: var(--cor-branca);
+}
+
+.botaoTentarNovamente:hover {
+    background-color: var(--cor-botao-destaque);
+}
+
+.conteiner {
+    display: grid;
+    gap: 24px;
+}
+
+@media (min-width: 768px) {
+    .conteiner {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}

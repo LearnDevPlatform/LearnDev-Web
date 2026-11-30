@@ -1,0 +1,133 @@
+.conteiner {
+    background-color: var(--cor-fundo);
+    padding: 112px 24px;
+}
+
+.conteinerEscolhaOnde {
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 64px;
+    max-width: 1152px;
+    text-align: center;
+}
+
+.tituloEscolhaOnde {
+    font-family: var(--fonte-titulo);
+    font-size: var(--tamanho-titulo2);
+    line-height: 40px;
+    font-weight: 700;
+    color: var(--cor-texto);
+}
+
+@media (min-width: 640px) {
+    .tituloEscolhaOnde {
+        font-size: var(--tamanho-destaque1);
+        line-height: 1;
+    }
+}
+
+.textoPrimeiraVersao {
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 16px;
+    max-width: 576px;
+    color: var(--cor-texto-suave);
+}
+
+.conteinerIcone {
+    margin-left: auto;
+    margin-right: auto;
+    display: grid;
+    max-width: 1152px;
+    gap: 24px;
+}
+
+@media (min-width: 640px) {
+    .conteinerIcone {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 1024px) {
+    .conteinerIcone {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+.conteinerVerTrilhas {
+    border-radius: 16px;
+    border: 1px solid var(--cor-borda);
+    background-color: var(--cor-superficie);
+    padding: 24px;
+    box-shadow: var(--sombra-media);
+    transition: box-shadow .15s ease;
+}
+
+.conteinerVerTrilhas:hover {
+    box-shadow: var(--sombra-brilho);
+}
+
+.conteinerItem {
+    height: 48px;
+    width: 48px;
+    border-radius: 12px;
+}
+
+.conteinerLinha {
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--cor-branca);
+}
+
+.icone {
+    height: 24px;
+    width: 24px;
+}
+
+.subtituloTitulo {
+    margin-bottom: 4px;
+    font-family: var(--fonte-titulo);
+    font-size: var(--tamanho-base2);
+    line-height: 28px;
+    font-weight: 600;
+    color: var(--cor-texto);
+}
+
+.textoDescricao {
+    margin-bottom: 20px;
+    font-size: var(--tamanho-pequeno2);
+    line-height: 1.625;
+    color: var(--cor-texto-suave);
+}
+
+.linkVerTrilhas {
+    font-size: var(--tamanho-pequeno2);
+    line-height: 20px;
+    font-weight: 600;
+    color: var(--cor-primaria);
+    transition: all .15s ease;
+}
+
+.linkVerTrilhas:hover {
+    color: var(--cor-primaria-escura);
+}
+
+/* Gradientes de cada trilha (o nome da classe vem do campo "color" da trilha) */
+.gradienteAzul {
+    background-image: linear-gradient(to bottom right, var(--cor-botao), var(--cor-primaria));
+}
+
+.gradienteCeu {
+    background-image: linear-gradient(to bottom right, var(--cor-botao), var(--cor-terciaria));
+}
+
+.gradienteCeuInvertido {
+    background-image: linear-gradient(to bottom right, var(--cor-terciaria), var(--cor-botao));
+}
+
+.gradienteUva {
+    background-image: linear-gradient(to bottom right, var(--cor-secundaria), var(--cor-botao));
+}
+

@@ -1,0 +1,99 @@
+.conteiner {
+    position: relative;
+    overflow: hidden;
+    background-color: var(--cor-fundo);
+    padding: 144px 24px 96px 24px;
+}
+
+.conteinerEstrela {
+    position: absolute;
+    top: 96px;
+    left: 40px;
+    display: none;
+    color: var(--cor-primaria-borda);
+}
+
+@media (min-width: 768px) {
+    .conteinerEstrela {
+        display: block;
+    }
+}
+
+.estrela {
+    height: 40px;
+    width: 40px;
+}
+
+.conteinerIcone {
+    margin-left: auto;
+    margin-right: auto;
+    display: grid;
+    max-width: 1280px;
+    align-items: center;
+    gap: 64px;
+}
+
+@media (min-width: 1024px) {
+    .conteinerIcone {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.conteinerAprendizadoEstruturado {
+    margin-bottom: 24px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border-radius: 9999px;
+    border: 1px solid var(--cor-borda);
+    background-color: var(--cor-superficie);
+    padding: 6px 16px;
+    box-shadow: var(--sombra-pequena);
+}
+
+.icone {
+    height: 16px;
+    width: 16px;
+    color: var(--cor-primaria);
+}
+
+.rotuloAprendizadoEstruturado {
+    font-size: var(--tamanho-pequeno1);
+    line-height: 16px;
+    font-weight: 600;
+    color: var(--cor-texto-suave);
+}
+
+.tituloJornadaDominar {
+    margin-bottom: 24px;
+    font-family: var(--fonte-titulo);
+    font-size: var(--tamanho-destaque1);
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--cor-texto);
+}
+
+@media (min-width: 640px) {
+    .tituloJornadaDominar {
+        font-size: var(--tamanho-destaque2);
+        line-height: 1;
+    }
+}
+
+.rotuloProgramacao {
+    color: var(--cor-primaria);
+}
+
+.textoLearndevPlataforma {
+    margin-bottom: 40px;
+    max-width: 512px;
+    font-size: var(--tamanho-base2);
+    line-height: 28px;
+    color: var(--cor-texto-suave);
+}
+
+.conteinerComecarAgora {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}

@@ -1,0 +1,64 @@
+.conteiner {
+    position: relative;
+    display: inline-block;
+}
+
+.botaoValor {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-radius: 9999px;
+    border: 1px solid var(--cor-borda);
+    background-color: var(--cor-superficie);
+    padding: 8px 16px;
+    font-size: var(--tamanho-pequeno2);
+    line-height: 20px;
+    font-weight: 500;
+    color: var(--cor-texto-suave);
+    transition: all .15s ease;
+}
+
+.botaoValor:hover {
+    border-color: var(--cor-primaria-borda);
+}
+
+.icone {
+    height: 16px;
+    width: 16px;
+}
+
+.conteinerConcluido {
+    position: absolute;
+    right: 0px;
+    z-index: 30;
+    margin-top: 8px;
+    width: 176px;
+    overflow: hidden;
+    border-radius: 12px;
+    border: 1px solid var(--cor-borda);
+    background-color: var(--cor-superficie);
+    box-shadow: var(--sombra-media);
+}
+
+.botaoConcluido {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 16px;
+    text-align: left;
+    font-size: var(--tamanho-pequeno2);
+    line-height: 20px;
+    color: var(--cor-texto-suave);
+    transition: all .15s ease;
+}
+
+.botaoConcluido:hover {
+    background-color: var(--cor-fundo);
+}
+
+.iconeConcluido {
+    height: 16px;
+    width: 16px;
+    color: var(--cor-primaria);
+}

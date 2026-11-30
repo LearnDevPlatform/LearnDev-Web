@@ -1,0 +1,22 @@
+.conteiner {
+    position: relative;
+    display: inline-flex;
+    width: 100%;
+}
+
+.rotulo {
+    position: absolute;
+    top: -2.5rem;
+    left: 50%;
+    z-index: 20;
+    transform: translateX(-50%);
+    white-space: nowrap;
+    border-radius: 8px;
+    background-color: var(--cor-fundo-codigo);
+    padding: 6px 12px;
+    font-size: var(--tamanho-pequeno1);
+    line-height: 16px;
+    font-weight: 500;
+    color: var(--cor-branca);
+    box-shadow: var(--sombra-media);
+}

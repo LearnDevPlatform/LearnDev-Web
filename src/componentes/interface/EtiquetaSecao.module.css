@@ -1,0 +1,29 @@
+@keyframes pulse {
+    50% {
+        opacity: .5;
+    }
+}
+
+.conteiner {
+    margin-bottom: 16px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border-radius: 9999px;
+    background-color: var(--cor-primaria-fundo);
+    padding: 6px 16px;
+    font-size: var(--tamanho-pequeno1);
+    line-height: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.025em;
+    color: var(--cor-primaria);
+}
+
+.rotulo {
+    height: 6px;
+    width: 6px;
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    border-radius: 9999px;
+    background-color: var(--cor-botao);
+}

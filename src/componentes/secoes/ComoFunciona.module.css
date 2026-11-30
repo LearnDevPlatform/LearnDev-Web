@@ -1,0 +1,110 @@
+.conteiner {
+    position: relative;
+    background-color: var(--cor-superficie);
+    padding: 112px 24px;
+}
+
+.conteinerAulaPensada {
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 64px;
+    max-width: 1152px;
+    text-align: center;
+}
+
+.tituloAulaPensada {
+    font-family: var(--fonte-titulo);
+    font-size: var(--tamanho-titulo2);
+    line-height: 40px;
+    font-weight: 700;
+    color: var(--cor-texto);
+}
+
+@media (min-width: 640px) {
+    .tituloAulaPensada {
+        font-size: var(--tamanho-destaque1);
+        line-height: 1;
+    }
+}
+
+.conteinerElemento {
+    position: relative;
+    margin-left: auto;
+    margin-right: auto;
+    display: grid;
+    max-width: 1152px;
+    gap: 40px;
+}
+
+@media (min-width: 768px) {
+    .conteinerElemento {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+.conteinerItem {
+    position: absolute;
+    top: 56px;
+    left: 16%;
+    right: 16%;
+    z-index: -10;
+    display: none;
+    border-top: 2px dashed var(--cor-borda);
+    border-style: dashed;
+}
+
+@media (min-width: 768px) {
+    .conteinerItem {
+        display: block;
+    }
+}
+
+.conteinerPasso {
+    border-radius: 16px;
+    border: 1px solid var(--cor-borda);
+    background-color: var(--cor-fundo);
+    padding: 32px;
+    text-align: center;
+}
+
+.conteinerLinha {
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 24px;
+    display: flex;
+    height: 64px;
+    width: 64px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 16px;
+    background-color: var(--cor-primaria-fundo);
+    color: var(--cor-primaria);
+}
+
+.elemento {
+    height: 32px;
+    width: 32px;
+}
+
+.rotuloPasso {
+    font-size: var(--tamanho-pequeno1);
+    line-height: 16px;
+    font-weight: 700;
+    color: var(--cor-primaria);
+}
+
+.subtituloTitulo {
+    margin-top: 8px;
+    margin-bottom: 12px;
+    font-family: var(--fonte-titulo);
+    font-size: var(--tamanho-base3);
+    line-height: 28px;
+    font-weight: 600;
+    color: var(--cor-texto);
+}
+
+.textoDescricao {
+    font-size: var(--tamanho-pequeno2);
+    line-height: 1.625;
+    color: var(--cor-texto-suave);
+}
